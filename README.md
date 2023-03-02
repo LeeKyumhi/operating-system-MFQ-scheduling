@@ -2,8 +2,11 @@
 operating system lecture assignment
 
 3개의 RQ를 갖는 MFQ 스케줄링 기법 구현
+
 • Q0: Time quantum 2인RR 스케줄링기법사용
+
 • Q1: Time quantum 4인RR 스케줄링기법사용
+
 • Q2: SPN 스케줄링기법사용
 
 
